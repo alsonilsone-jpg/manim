@@ -1,411 +1,212 @@
-==========
-Quickstart
-==========
+THE SPHERICAL PVAC MODEL — ADVANCED MATHEMATICAL ANIMATION
 
-.. note::
+Create a professional mathematical physics animation using Manim Community Edition.
 
-  Before proceeding, install Manim and make sure it is running properly by
-  following the steps in :doc:`../installation`. For
-  information on using Manim with Jupyterlab or Jupyter notebook, go to the
-  documentation for the
-  :meth:`IPython magic command <manim.utils.ipython_magic.ManimMagic.manim>`,
-  ``%%manim``.
+This is NOT a generic space video.
 
+The mathematical equations MUST be the main visual subjects of the entire production.
 
-.. important::
+1. VISUAL DIRECTION
 
-  If you installed Manim in the recommended way, using the
-  Python management tool ``uv``, then you either need to make sure the corresponding
-  virtual environment is activated (follow the instructions printed on running ``uv venv``),
-  or you need to remember to prefix the ``manim`` command in the console with ``uv run``;
-  that is, ``uv run manim ...``.
+Create an extraordinary cinematic mathematical environment:
 
-Overview
-********
+* Pure black cosmic background.
+* Large luminous golden mathematical equations.
+* Three-dimensional spherical geometry.
+* Sophisticated volumetric lighting.
+* Smooth camera movements.
+* Deep spatial perspective.
+* Golden particles and mathematical structures.
+* Professional theoretical physics documentary aesthetic.
 
-This quickstart guide will lead you through creating a sample project using Manim: an animation
-engine for precise programmatic animations.
+Vertical 9:16 composition.
 
-First, you will use a command line
-interface to create a ``Scene``, the class through which Manim generates videos.
-In the ``Scene`` you will animate a circle. Then you will add another ``Scene`` showing
-a square transforming into a circle. This will be your introduction to Manim's animation ability.
-Afterwards, you will position multiple mathematical objects (``Mobject``\s). Finally, you
-will learn the ``.animate`` syntax, a powerful feature that animates the methods you
-use to modify ``Mobject``\s.
+2. EQUATIONS MUST BE ANIMATED
 
+Every equation must be rendered using native mathematical typesetting (MathTex or equivalent).
 
-Starting a new project
-**********************
+Never generate equations as random images or approximate text.
 
-Start by creating a new folder::
+Use actual mathematical objects that can be individually animated.
 
-   manim init project my-project --default
+Perform the following animations:
 
-The ``my-project`` folder is the root folder for your project. It contains all the files that Manim needs to function,
-as well as any output that your project produces.
+* Write equations progressively, symbol by symbol.
+* Separate numerators and denominators.
+* Animate fractions assembling into complete expressions.
+* Highlight exponents and coefficients.
+* Transform one mathematical expression into another.
+* Move the camera toward individual terms.
+* Rotate mathematical expressions in three-dimensional space.
+* Make mathematical symbols float around the central spherical object.
+* Connect equations to their corresponding geometric representations.
 
+3. MAIN EQUATION — CINEMATIC ANIMATION
 
-Animating a circle
-******************
+Display:
 
-1. Open a text editor, such as Notepad. Open the file ``main.py`` in the ``my-project`` folder.
-   It should look something like this:
+P_vac = 3GM²/(4πR⁴)
 
-   .. code-block:: python
+Begin with an empty black screen.
 
-     from manim import *
+The symbols G, M, R, and π emerge individually.
 
+The fraction assembles in front of the camera.
 
-     class CreateCircle(Scene):
-         def construct(self):
-             circle = Circle()  # create a circle
-             circle.set_fill(PINK, opacity=0.5)  # set the color and transparency
-             self.play(Create(circle))  # show the circle on screen
+The exponent 4 rises above R and becomes illuminated.
 
+The entire equation expands until it fills the screen.
 
-2. Open the command line, navigate to your project folder, and execute
-   the following command:
+A three-dimensional sphere appears behind the equation.
 
-   .. code-block:: bash
+The camera circles the equation and sphere together.
 
-     manim -pql main.py CreateCircle
+The equation must remain readable.
 
-Manim will output rendering information, then create an MP4 file.
-Your default movie player will play the MP4 file, displaying the following animation.
+4. MATHEMATICAL TRANSFORMATION
 
-.. manim:: CreateCircle
-   :hide_source:
+Transform the first expression into:
 
-   class CreateCircle(Scene):
-       def construct(self):
-           circle = Circle()                   # create a circle
-           circle.set_fill(PINK, opacity=0.5)  # set the color and transparency
-           self.play(Create(circle))     # show the circle on screen
+P_vac = (4πG/3)ρ²R²
 
-If you see an animation of a pink circle being drawn, congratulations!
-You just wrote your first Manim scene from scratch.
+Then transform it into:
 
-If you get an error
-message instead, you do not see a video, or if the video output does not
-look like the preceding animation, it is likely that Manim has not been
-installed correctly. Please refer to our :doc:`FAQ section </faq/index>`
-for help with the most common issues.
+P_vac = 3g²/(4πG)
 
+The transformation must be mathematically typeset, smooth and visually precise.
 
-***********
-Explanation
-***********
+The camera follows the transformation from left to right.
 
-Let's go over the script you just executed line by line to see how Manim was
-able to draw the circle.
+5. FOURTH-POWER VISUALIZATION
 
-The first line imports all of the contents of the library:
+Display:
 
-.. code-block:: python
+P_vac ∝ R⁻⁴
 
-   from manim import *
+Create an enormous golden R⁻⁴ floating in three-dimensional space.
 
-This is the recommended way of using Manim, as a single script often uses
-multiple names from the Manim namespace. In your script, you imported and used
-``Scene``, ``Circle``, ``PINK`` and ``Create``.
+The camera zooms directly toward the exponent −4.
 
-Now let's look at the next two lines:
+A spherical object appears beside the expression.
 
-.. code-block:: python
+As its radius decreases, dynamically animate a pressure indicator increasing according to the inverse fourth-power relationship.
 
-   class CreateCircle(Scene):
-       def construct(self):
-           [...]
+Show a mathematical graph of P_vac against R.
 
-Most of the time, the code for scripting an animation is entirely contained within
-the :meth:`~.Scene.construct` method of a :class:`.Scene` class.
-Inside :meth:`~.Scene.construct`, you can create objects, display them on screen, and animate them.
+Draw the curve progressively.
 
-The next two lines create a circle and set its color and opacity:
+6. DIFFERENTIAL EQUATIONS
 
-.. code-block:: python
+Animate:
 
-           circle = Circle()  # create a circle
-           circle.set_fill(PINK, opacity=0.5)  # set the color and transparency
+Ṗ_vac/P_vac = 2(Ṁ/M) − 4(Ṙ/R)
 
-Finally, the last line uses the animation :class:`.Create` to display the
-circle on your screen:
+Show each mathematical term appearing independently.
 
-.. code-block:: python
+Illuminate the mass contribution and radius contribution separately.
 
-           self.play(Create(circle))  # show the circle on screen
+Then combine the entire expression.
 
-.. tip:: All animations must reside within the :meth:`~.Scene.construct` method of a
-         class derived from :class:`.Scene`.  Other code, such as auxiliary
-         or mathematical functions, may reside outside the class.
+Display:
 
+Ṗ_vac/P_vac = (4/3)(ρ̇/ρ)
 
-Transforming a square into a circle
-***********************************
+Use a smooth mathematical transformation between the two displayed expressions.
 
-With our circle animation complete, let's move on to something a little more complicated.
+7. GRAVITATIONAL COLLAPSE
 
-1. Open ``scene.py``, and add the following code snippet below the ``CreateCircle`` class:
+Display:
 
-.. code-block:: python
+Ṙ = −√[2GM(1/R − 1/R₀)]
 
-   class SquareToCircle(Scene):
-       def construct(self):
-           circle = Circle()  # create a circle
-           circle.set_fill(PINK, opacity=0.5)  # set color and transparency
+Animate the equation first.
 
-           square = Square()  # create a square
-           square.rotate(PI / 4)  # rotate a certain amount
+Then create a spherical object with a visible radius marker.
 
-           self.play(Create(square))  # animate the creation of the square
-           self.play(Transform(square, circle))  # interpolate the square into the circle
-           self.play(FadeOut(square))  # fade out animation
+The radius marker moves inward as the sphere contracts.
 
-2. Render ``SquareToCircle`` by running the following command in the command line:
+The camera follows the radius.
 
-.. code-block:: bash
+Display:
 
-   manim -pql scene.py SquareToCircle
+t_ff = (π/2√2)√(R₀³/GM)
 
-The following animation will render:
+Create a cinematic mathematical timeline.
 
-.. manim:: SquareToCircle2
-   :hide_source:
+8. RELATIVISTIC CONDITION
 
-   class SquareToCircle2(Scene):
-       def construct(self):
-           circle = Circle()  # create a circle
-           circle.set_fill(PINK, opacity=0.5)  # set color and transparency
+Display:
 
-           square = Square()  # create a square
-           square.rotate(PI / 4)  # rotate a certain amount
+x = 2P_vac/(ρc²) = 1
 
-           self.play(Create(square))  # animate the creation of the square
-           self.play(Transform(square, circle))  # interpolate the square into the circle
-           self.play(FadeOut(square))  # fade out animation
+Make the equation enormous.
 
-This example shows one of the primary features of Manim: the ability to
-implement complicated and mathematically intensive animations (such as cleanly
-interpolating between two geometric shapes) with just a few lines of code.
+The camera travels through the mathematical expression.
 
+Illuminate x and the value 1.
 
-Positioning ``Mobject``\s
-*************************
+A spherical gravitational structure appears in the background.
 
-Next, let's go over some basic techniques for positioning ``Mobject``\s.
+9. CRITICAL QUANTITIES
 
-1. Open ``scene.py``, and add the following code snippet below the ``SquareToCircle`` class:
+Display:
 
-.. code-block:: python
+ρ_s = 3c⁶/(32πG³M²)
 
-   class SquareAndCircle(Scene):
-       def construct(self):
-           circle = Circle()  # create a circle
-           circle.set_fill(PINK, opacity=0.5)  # set the color and transparency
+Then:
 
-           square = Square()  # create a square
-           square.set_fill(BLUE, opacity=0.5)  # set the color and transparency
+P_s = (1/2)ρ_sc²
 
-           square.next_to(circle, RIGHT, buff=0.5)  # set the position
-           self.play(Create(circle), Create(square))  # show the shapes on screen
+Animate the fractions assembling from individual mathematical components.
 
-2. Render ``SquareAndCircle`` by running the following command in the command line:
+Display both equations in a sophisticated three-dimensional mathematical composition.
 
-.. code-block:: bash
+10. ENERGY RELATIONSHIP
 
-   manim -pql scene.py SquareAndCircle
+Display:
 
-The following animation will render:
+(P_vac V)_s = (1/2)Mc²
 
-.. manim:: SquareAndCircle2
-   :hide_source:
+Make the expression emerge from the center of the spherical structure.
 
-   class SquareAndCircle2(Scene):
-       def construct(self):
-           circle = Circle()  # create a circle
-           circle.set_fill(PINK, opacity=0.5)  # set the color and transparency
+Animate the left and right sides independently before bringing them together.
 
-           square = Square() # create a square
-           square.set_fill(BLUE, opacity=0.5) # set the color and transparency
+11. FINAL TEMPERATURE
 
-           square.next_to(circle, RIGHT, buff=0.5) # set the position
-           self.play(Create(circle), Create(square))  # show the shapes on screen
+Display:
 
-``next_to`` is a ``Mobject`` method for positioning ``Mobject``\s.
+T_s = μm_uc²/(2k_B)
 
-We first specified
-the pink circle as the square's reference point by passing ``circle`` as the method's first argument.
-The second argument is used to specify the direction the ``Mobject`` is placed relative to the reference point.
-In this case, we set the direction to ``RIGHT``, telling Manim to position the square to the right of the circle.
-Finally, ``buff=0.5`` applied a small distance buffer between the two objects.
+The equation appears in enormous golden typography.
 
-Try changing ``RIGHT`` to ``LEFT``, ``UP``, or ``DOWN`` instead, and see how that changes the position of the square.
+The camera slowly rotates around the expression.
 
-Using positioning methods, you can render a scene with multiple ``Mobject``\s,
-setting their locations in the scene using coordinates or positioning them
-relative to each other.
+12. FINAL SEQUENCE
 
-For more information on ``next_to`` and other positioning methods, check out the
-list of :class:`.Mobject` methods in our reference manual.
+Display all the main equations in a sophisticated mathematical arrangement.
 
+The camera moves backward, revealing a three-dimensional spherical structure surrounded by the equations.
 
-Using ``.animate`` syntax to animate methods
-********************************************
+Final title:
 
-The final lesson in this tutorial is using ``.animate``, a ``Mobject`` method which
-animates changes you make to a ``Mobject``. When you prepend ``.animate`` to any
-method call that modifies a ``Mobject``, the method becomes an animation which
-can be played using ``self.play``. Let's return to ``SquareToCircle`` to see the
-differences between using methods when creating a ``Mobject``,
-and animating those method calls with ``.animate``.
+THE SPHERICAL PVAC MODEL
 
-1. Open ``scene.py``, and add the following code snippet below the ``SquareAndCircle`` class:
+UNIVERSUS LOGICAE SERVUS
 
-.. code-block:: python
+THE UNIVERSE IS SUBJECT TO LOGIC.
 
-   class AnimatedSquareToCircle(Scene):
-       def construct(self):
-           circle = Circle()  # create a circle
-           square = Square()  # create a square
+TECHNICAL REQUIREMENTS
 
-           self.play(Create(square))  # show the square on screen
-           self.play(square.animate.rotate(PI / 4))  # rotate the square
-           self.play(Transform(square, circle))  # transform the square into a circle
-           self.play(
-               square.animate.set_fill(PINK, opacity=0.5)
-           )  # color the circle on screen
+* Use Manim Community Edition.
+* Use MathTex for mathematical expressions.
+* Use actual mathematical transformations.
+* Use MovingCameraScene and ThreeDScene where appropriate.
+* Use smooth transitions and precise timing.
+* Preserve every equation exactly.
+* Never substitute equations with decorative symbols.
+* Never invent mathematical terms.
+* Render equations as crisp vector-based mathematical objects.
+* Ensure all expressions remain readable.
+* Produce a complete MP4 video.
 
-2. Render ``AnimatedSquareToCircle`` by running the following command in the command line:
-
-.. code-block:: bash
-
-   manim -pql scene.py AnimatedSquareToCircle
-
-The following animation will render:
-
-.. manim:: AnimatedSquareToCircle2
-   :hide_source:
-
-   class AnimatedSquareToCircle2(Scene):
-       def construct(self):
-           circle = Circle()  # create a circle
-           square = Square()  # create a square
-
-           self.play(Create(square))  # show the square on screen
-           self.play(square.animate.rotate(PI / 4))  # rotate the square
-           self.play(Transform(square, circle))  # transform the square into a circle
-           self.play(square.animate.set_fill(PINK, opacity=0.5))  # color the circle on screen
-
-The first ``self.play`` creates the square. The second animates rotating it 45 degrees.
-The third transforms the square into a circle, and the last colors the circle pink.
-Although the end result is the same as that of ``SquareToCircle``, ``.animate`` shows
-``rotate`` and ``set_fill`` being applied to the ``Mobject`` dynamically, instead of creating them
-with the changes already applied.
-
-Try other methods, like ``flip`` or ``shift``, and see what happens.
-
-3. Open ``scene.py``, and add the following code snippet below the ``AnimatedSquareToCircle`` class:
-
-.. code-block:: python
-
-   class DifferentRotations(Scene):
-       def construct(self):
-           left_square = Square(color=BLUE, fill_opacity=0.7).shift(2 * LEFT)
-           right_square = Square(color=GREEN, fill_opacity=0.7).shift(2 * RIGHT)
-           self.play(
-               left_square.animate.rotate(PI), Rotate(right_square, angle=PI), run_time=2
-           )
-           self.wait()
-
-4. Render ``DifferentRotations`` by running the following command in the command line:
-
-.. code-block:: bash
-
-   manim -pql scene.py DifferentRotations
-
-The following animation will render:
-
-.. manim:: DifferentRotations2
-   :hide_source:
-
-   class DifferentRotations2(Scene):
-       def construct(self):
-           left_square = Square(color=BLUE, fill_opacity=0.7).shift(2*LEFT)
-           right_square = Square(color=GREEN, fill_opacity=0.7).shift(2*RIGHT)
-           self.play(left_square.animate.rotate(PI), Rotate(right_square, angle=PI), run_time=2)
-           self.wait()
-
-This ``Scene`` illustrates the quirks of ``.animate``. When using ``.animate``, Manim
-actually takes a ``Mobject``'s starting state and its ending state and interpolates the two.
-In the ``AnimatedSquareToCircle`` class, you can observe this when the square rotates:
-the corners of the square appear to contract slightly as they move into the positions required
-for the first square to transform into the second one.
-
-In ``DifferentRotations``, the difference between ``.animate``'s interpretation of rotation and the
-``Rotate`` method is far more apparent. The starting and ending states of a ``Mobject`` rotated 180 degrees
-are the same, so ``.animate`` tries to interpolate two identical objects and the result is the left square.
-If you find that your own usage of ``.animate`` is causing similar unwanted behavior, consider
-using conventional animation methods like the right square, which uses ``Rotate``.
-
-
-``Transform`` vs ``ReplacementTransform``
-*****************************************
-The difference between ``Transform`` and ``ReplacementTransform`` is that ``Transform(mob1, mob2)`` transforms the points
-(as well as other attributes like color) of ``mob1`` into the points/attributes of ``mob2``.
-
-``ReplacementTransform(mob1, mob2)`` on the other hand literally replaces ``mob1`` on the scene with ``mob2``.
-
-The use of ``ReplacementTransform`` or ``Transform`` is mostly up to personal preference. They can be used to accomplish the same effect, as shown below.
-
-.. code-block:: python
-
-    class TwoTransforms(Scene):
-        def transform(self):
-            a = Circle()
-            b = Square()
-            c = Triangle()
-            self.play(Transform(a, b))
-            self.play(Transform(a, c))
-            self.play(FadeOut(a))
-
-        def replacement_transform(self):
-            a = Circle()
-            b = Square()
-            c = Triangle()
-            self.play(ReplacementTransform(a, b))
-            self.play(ReplacementTransform(b, c))
-            self.play(FadeOut(c))
-
-        def construct(self):
-            self.transform()
-            self.wait(0.5)  # wait for 0.5 seconds
-            self.replacement_transform()
-
-
-However, in some cases it is more beneficial to use ``Transform``, like when you are transforming several mobjects one after the other.
-The code below avoids having to keep a reference to the last mobject that was transformed.
-
-.. manim:: TransformCycle
-
-    class TransformCycle(Scene):
-        def construct(self):
-            a = Circle()
-            t1 = Square()
-            t2 = Triangle()
-            self.add(a)
-            self.wait()
-            for t in [t1,t2]:
-                self.play(Transform(a,t))
-
-************
-You're done!
-************
-
-With a working installation of Manim and this sample project under your belt,
-you're ready to start creating animations of your own.  To learn
-more about what Manim is doing under the hood, move on to the next tutorial:
-:doc:`output_and_config`.  For an overview of
-Manim's features, as well as its configuration and other settings, check out the
-other :doc:`Tutorials <../tutorials/index>`.  For a list of all available features, refer to the
-:doc:`../reference` page.
+The equations must dominate the visual experience from beginning to end.
